@@ -1,0 +1,18 @@
+{
+  "block.createestrogen.centrifuge": "离心机",
+  "block.createestrogen.moth_seat": "玫瑰枫蛾座椅",
+  "create.tooltip.speedRequirement.max": "最高",
+  "createestrogen.ponder.basic.header": "如何使用离心机",
+  "createestrogen.ponder.basic.text_1": "离心机本身没有物品或流体缓存，你需要在周围放置流体容器才能让它工作！",
+  "createestrogen.ponder.basic.text_2": "你可以从底部输入流体",
+  "createestrogen.ponder.basic.text_3": "并从顶部输出流体",
+  "createestrogen.ponder.intro.header": "离心机运行要求",
+  "createestrogen.ponder.intro.text_1": "离心机需要最高转速（256 RPM）才能运行！",
+  "createestrogen.recipe.centrifuging": "离心",
+  "emi.category.createestrogen.centrifuging": "离心",
+  "item.createestrogen.incomplete_estrogen_patches": "雌二醇贴片（半成品）",
+  "item.createestrogen.incomplete_uwu": "UwU（半成品）",
+  "item.createestrogen.package": "雌二醇片包裹",
+  "item.createestrogen.used_filter": "用过的滤网",
+  "itemGroup.createestrogen.createestrogen": "机械动力：雌激素"
+}
